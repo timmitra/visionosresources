@@ -158,6 +158,7 @@ My collection of awesome[^1] visionOS code and resources
 
 - [diff visionOS](https://it-guy-technologies.kit.com) companion newsletter to this resource page.
 - [Step Into Vision Newsletter](https://stepinto.vision/articles/step-into-newsletter-september-26-2025/)
+- [visionOS.fan](https://visionos.fan/) Weekly Apple Vision Pro & visionOS newsletter (1,200+ subscribers) covering updates, apps, open-source tools, and community submissions.
 
 #### Miscellaneous
 
